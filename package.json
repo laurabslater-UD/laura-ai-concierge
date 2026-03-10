@@ -1,0 +1,12 @@
+{
+  "name": "laura-ai-concierge",
+  "version": "1.0.0",
+  "description": "Laura AI — UNCHAINED Digital Concierge",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
